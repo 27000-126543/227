@@ -9,6 +9,7 @@ import { config } from './config';
 import { errorHandler, notFound } from './middleware/errorHandler';
 import logger from './utils/logger';
 import { connectDatabase } from './db/connection';
+import { seedDatabase } from './db/seed';
 import { initSocket } from './services/socketService';
 import { generateDailyReport } from './services/reportService';
 import { generateDailySchedule } from './services/schedulingService';
@@ -69,6 +70,7 @@ const setupCronJobs = (): void => {
 const startServer = async (): Promise<void> => {
   try {
     await connectDatabase();
+    await seedDatabase();
 
     setupCronJobs();
 

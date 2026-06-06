@@ -11,6 +11,7 @@ export interface TimeWindow {
 }
 
 export enum ParkZone {
+  MAIN_STREET = 'main_street',
   ADVENTURE = 'adventure',
   FANTASY = 'fantasy',
   FUTURE = 'future',
@@ -19,10 +20,22 @@ export enum ParkZone {
   FOOD_COURT = 'food_court'
 }
 
+export enum AttractionCategory {
+  ROLLER_COASTER = 'roller_coaster',
+  THRILL_RIDE = 'thrill_ride',
+  FAMILY = 'family',
+  SIMULATOR = 'simulator',
+  SHOW = 'show',
+  WATER_RIDE = 'water_ride',
+  FOOD = 'food',
+  OTHER = 'other'
+}
+
 export enum AttractionType {
   ROLLER_COASTER = 'roller_coaster',
   THRILL_RIDE = 'thrill_ride',
   FAMILY_RIDE = 'family_ride',
+  SIMULATOR = 'simulator',
   SHOW = 'show',
   WATER_RIDE = 'water_ride',
   FOOD = 'food'
